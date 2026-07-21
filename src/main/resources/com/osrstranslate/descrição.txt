@@ -1,0 +1,3 @@
+- translations originais até a linha = 43874
+- Linha 120.992 é a última tinha com os dados organizados, depois disso add dados od chisel que vão até a 147.661
+-147.714 antes de add novas quests:

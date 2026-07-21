@@ -1,0 +1,34 @@
+# Build
+build/
+.gradle/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Dados coletados (grandes, mudam frequentemente)
+osrs_corpus_collected.json
+osrs_corpus_collected_*.json
+
+# Logs
+*.log
+session.txt
+
+# Temporarios locais
+.tmp.driveupload/
+*.tmp
+
+# Arquivos internos do projeto de coleta
+data/
+pipeline3/
+plugins_analises/
+translations_flat/
+translations_review/
+
+# Exportacoes geradas
+data/exports/cache/
+data/exports/plugin/chat_message_types_from_runelite_logs.csv
+data/exports/plugin/didyouknow_from_runelite_logs.json
